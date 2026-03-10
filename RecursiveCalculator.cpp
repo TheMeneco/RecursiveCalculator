@@ -58,7 +58,7 @@ void pausar() {
 void printHeader() {
     cout << CYAN << BOLD;
     cout << "\n  +==================================================+\n";
-    cout << "  |   SOLUCIONADOR DE RELACIONES DE RECURRENCIA   | By: Johan S\n";
+    cout << "  |   SOLUCIONADOR DE RELACIONES DE RECURRENCIA   | By: Johan Danilo\n";
     cout << "  +==================================================+\n";
     cout << RESET;
 }
